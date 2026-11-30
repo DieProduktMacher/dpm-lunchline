@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-30",
   "restaurants": [
     {
       "id": "augustiner",
@@ -7,12 +7,12 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/27.11.2026_Tageskarte.pdf",
+      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/30.11.2026_Tageskarte.pdf",
       "format": "pdf",
       "days": {
-        "Freitag": [
+        "Montag": [
           {
-            "dish": "Seelachsfilet gebacken mit Kartoffel-Gurkensalat und Remouladensauce",
+            "dish": "Jägerbraten mit Waldpilz-Kräuterrahmsauce und Butterspätzle",
             "description": "Tagesangebot Mo–Fr, 11:30–15:00 Uhr",
             "price": "9,90 €"
           }
@@ -27,29 +27,29 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://cdn.shopify.com/s/files/1/0430/1049/0522/files/KW48_2026.pdf?v=1795443451",
+      "source_url": "https://cdn.shopify.com/s/files/1/0430/1049/0522/files/KW49_2026.pdf?v=1796028737",
       "format": "pdf",
       "days": {
         "Montag": [
           {
-            "dish": "Gyros | Tzatziki | Pita",
+            "dish": "Gebackenes Hühnchen süß-sauer | Reis",
             "description": null,
             "price": "12,90 €"
           },
           {
-            "dish": "Hausgemachte Spinatspätzle Ricottasauce",
+            "dish": "Kürbisrisotto",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Dienstag": [
           {
-            "dish": "Chili con Carne | Guacamole | Tacos",
+            "dish": "Rinderroulade | Blaukraut | Spätzle",
             "description": null,
             "price": "12,90 €"
           },
           {
-            "dish": "Rahmspinat | Salzkartoffel | 2 Spiegeleier",
+            "dish": "Kartoffelgratin | Gemüse | Sauce Hollandaise",
             "description": null,
             "price": "11,50 €"
           }
@@ -61,41 +61,36 @@
             "price": null
           },
           {
-            "dish": "MOCCASOLA Cheese- oder Vegiburger | Pommes",
+            "dish": "Frankfurter Kochkässchnitzel | Sauerteigbrot | Blattsalat",
             "description": null,
             "price": "12,90 €"
           },
           {
-            "dish": "Als Double Burger  | + Bacon",
-            "description": null,
-            "price": "16,90 €"
-          },
-          {
-            "dish": "Tortellini | Weißwein-Sahne Sauce | Erbsen",
+            "dish": "Spaghetti al´Arrabbiata | Grana Padano",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Donnerstag": [
           {
-            "dish": "Teriyaki Hühnchen | Gemüse | Duftreis",
+            "dish": "Hausgemachte Ofenlasagne",
             "description": null,
             "price": "12,90 €"
           },
           {
-            "dish": "Spinat & Kasknödel | Rahmkraut",
+            "dish": "Gemüse Tikka Masala | Basmati Reis",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Freitag": [
           {
-            "dish": "Tagliatelle Salmone | Zitronensauce",
+            "dish": "Fish´n Chips | Erbsenpüree",
             "description": null,
             "price": "12,90 €"
           },
           {
-            "dish": "Ofenkartoffel | Kräuterquark | Blattsalat",
+            "dish": "Caesar Salat | gebackene Champignons",
             "description": null,
             "price": "11,50 €"
           }
@@ -115,60 +110,60 @@
       "days": {
         "Montag": [
           {
-            "dish": "Rigatoni mit Zucchini, Sardellen und Tomatensauce",
+            "dish": "Gemischte Veggie-Ravioli mit Basilikumpesto",
             "description": null,
             "price": "10,50 €"
           },
           {
-            "dish": "Pinsa mit Auberginen und Gorgonzola",
+            "dish": "Pinsa (weiß) mit Mozzarella und getrocknete Tomaten  Rucola",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Dienstag": [
           {
-            "dish": "Rigatoni mit Zucchini, Sardellen und Tomatensauce",
+            "dish": "Gemischte Veggie-Ravioli mit Basilikumpesto",
             "description": null,
             "price": "10,50 €"
           },
           {
-            "dish": "Pinsa mit Auberginen und Gorgonzola",
+            "dish": "Pinsa (weiß) mit Mozzarella und getrocknete Tomaten  Rucola",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Mittwoch": [
           {
-            "dish": "Rigatoni mit Zucchini, Sardellen und Tomatensauce",
+            "dish": "Gemischte Veggie-Ravioli mit Basilikumpesto",
             "description": null,
             "price": "10,50 €"
           },
           {
-            "dish": "Pinsa mit Auberginen und Gorgonzola",
+            "dish": "Pinsa (weiß) mit Mozzarella und getrocknete Tomaten  Rucola",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Donnerstag": [
           {
-            "dish": "Rigatoni mit Zucchini, Sardellen und Tomatensauce",
+            "dish": "Gemischte Veggie-Ravioli mit Basilikumpesto",
             "description": null,
             "price": "10,50 €"
           },
           {
-            "dish": "Pinsa mit Auberginen und Gorgonzola",
+            "dish": "Pinsa (weiß) mit Mozzarella und getrocknete Tomaten  Rucola",
             "description": null,
             "price": "11,50 €"
           }
         ],
         "Freitag": [
           {
-            "dish": "Rigatoni mit Zucchini, Sardellen und Tomatensauce",
+            "dish": "Gemischte Veggie-Ravioli mit Basilikumpesto",
             "description": null,
             "price": "10,50 €"
           },
           {
-            "dish": "Pinsa mit Auberginen und Gorgonzola",
+            "dish": "Pinsa (weiß) mit Mozzarella und getrocknete Tomaten  Rucola",
             "description": null,
             "price": "11,50 €"
           }
@@ -188,37 +183,37 @@
       "days": {
         "Montag": [
           {
-            "dish": "Satay Chicken Salad",
-            "description": "Gebratenes Hühnchen auf gemischtem Salat und Erdnusssoße",
+            "dish": "Teriyaki Chicken Salat (mild)",
+            "description": "Mariniertes Hähnchen auf gemischtem Salat mit Reis und Erdnusssosse",
             "price": "10,00 €"
           },
           {
-            "dish": "Gelbes Thai Curry (pikant)",
-            "description": "mit Kartoffeln, Paprika, Bohnen, Karotten, Zucchini und Babymais. Dazu Reis",
+            "dish": "Rotes Thai Curry (Mittelscharf)",
+            "description": "mit Bohnen, Zucchini, Paprika, Karotten, Bambus und Basilikum. Dazu Reis",
             "price": "9,50 € (Hühnerfleisch) / 9,00 € (Tofu/Vegetarisch)"
           }
         ],
         "Dienstag": [
           {
-            "dish": "Gebratener Eierreis (mild)",
-            "description": "mit Erbsen, Karotten, Mais, Ei, Pilze, Paprika, Zwiebeln und Kräuter",
-            "price": "9,50 € (Hühnerfleisch) / 9,00 € (Vegetarisch)"
+            "dish": "Gebratener Curryreis (mild)",
+            "description": "mit Erbsen, Karotten, Mais, Ei, Pilze, Paprika, Zwiebeln, Soyasprossen und Kräuter",
+            "price": "9,50 € (Hühnerfleisch) / 9,00 € (Tofu/Vegetarisch)"
           },
           {
-            "dish": "Panang Thai Curry (mittelscharf)",
-            "description": "mit Bambus, Zucchini, Paprika, Karotten, Bohnen und Basilikum. Dazu Reis",
+            "dish": "Erdnuss Curry (pikant)",
+            "description": "mit Bambus, Zucchini, Paprika, Karotten, Bohnen, Erdnussbutter, Erdnüssen und Basilikum. Dazu Reis",
             "price": "9,50 € (Hühnerfleisch) / 9,00 € (Tofu/Vegetarisch)"
           }
         ],
         "Mittwoch": [
           {
-            "dish": "Gebratene Glasnudeln (mild)",
-            "description": "mit Hühnerfleisch, Broccoli, Karotten, Ei, Spitz Kohl, Porree und Sojasprossen",
+            "dish": "Pad Siuw Nudeln (mild)",
+            "description": "Gebratene Reisbandnudeln mit Hühnerfleisch, Broccoli, China Kohl, Paprika, Ei, Porree, Sojasprossen und Lauch",
             "price": "9,50 €"
           },
           {
-            "dish": "Kao Soi Thai Curry (pikant)",
-            "description": "mit Blumenkohl, Bambus, Zucchini, Karotten, Paprika, Bohnen, Babymais und Basilikum",
+            "dish": "Hunglay Curry (pikant)",
+            "description": "Burmesisches Hunglay Curry mit Ingwer, Blumenkohl, Paprika, Zucchini, Bambus, Karotten und Bohnen",
             "price": "9,50 € (Hühnerfleisch) / 9,00 € (Tofu/Vegetarisch)"
           }
         ],
@@ -229,20 +224,20 @@
             "price": "10,00 €"
           },
           {
-            "dish": "Matsman Thai Curry (Mittelscharf)",
-            "description": "mit Kartoffeln, Zucchini, Paprika, Karotten, Bohnen und Erdnüssen. Dazu Reis",
-            "price": "9,50 € (Hühnerfleisch) / 9,00 € (Tofu/Vegetarisch)"
+            "dish": "Grünes Thai Curry (mittelscharf)",
+            "description": "mit Bohnen, Auberginen, Paprika, Karotten, Bambus, Blumenkohl und Basilikum. Dazu Reis",
+            "price": "9,50 € (Hühnerfleisch) / 9,00 € (Gemüse und Tofu)"
           }
         ],
         "Freitag": [
           {
-            "dish": "Gochujang Bulgogi Hühnerpfanne (neu)",
-            "description": "scharf gebratenes Hühnchen mit buntem Gemüse",
+            "dish": "Gai Pad Pet (scharf)",
+            "description": "gebratenes Hühnerfleisch, mit Zucchini, Bambus, Broccoli, Bohnen, Karotten und Blumenkohl",
             "price": "10,00 €"
           },
           {
-            "dish": "Erdnuss Curry (pikant)",
-            "description": "mit Bambus, Zucchini, Paprika, Karotten, Bohnen, Erdnussbutter, Erdnüssen und Basilikum. Dazu Reis",
+            "dish": "Panang Thai Curry (mittelscharf)",
+            "description": "mit Bambus, Zucchini, Paprika, Karotten, Bohnen und Basilikum. Dazu Reis",
             "price": "9,50 € (Hühnerfleisch) / 9,00 € (Tofu/Vegetarisch)"
           }
         ]
@@ -259,15 +254,15 @@
       "source_url": "https://www.alter-wirt-thalkirchen.de/#wochenkarte",
       "format": "html",
       "days": {
-        "Freitag": [
+        "Montag": [
           {
-            "dish": "Tortiglioni mit Zucchini,Tomatenwürfeln",
-            "description": "mit Hummersoße",
+            "dish": "Rahmwirsing mit zwei Spiegeleiern",
+            "description": "und Butterkartoffeln",
             "price": "11,90 €"
           },
           {
-            "dish": "Gefüllte Kartoffelknödel mit Leberwurst",
-            "description": "an Sauerkraut und Speck-Sahne-Sauce",
+            "dish": "Pizza-Leberkas mit Spigelei",
+            "description": "Und Pommes",
             "price": "12,90 €"
           }
         ]
@@ -281,66 +276,66 @@
       "address": "Schertlinstraße 4, 81379 München",
       "category": "bike",
       "travel_minutes": 5,
-      "source_url": "https://cdn.website.dish.co/media/6e/bd/10308493/Muenchen-Speisekarte.pdf",
+      "source_url": "https://cdn.website.dish.co/media/e0/22/10321542/Muenchen-Speisekarte.pdf",
       "format": "pdf",
       "days": {
         "Montag": [
           {
-            "dish": "Grüne Bohnen Pastinakengemüse mit Reis",
+            "dish": "Kartoffelgemüsetopf mit Dip",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
           {
-            "dish": "Rind-,Hähnchenteller mit Reis",
+            "dish": "Nudeln mit Thunfischsoße",
             "description": "inkl. Tagessuppe",
             "price": "8,90 €"
           }
         ],
         "Dienstag": [
           {
-            "dish": "Kohrabi-Tomaten mit Kartoffelpüree",
+            "dish": "Gemüsefrikadellen mit Kartoffelpüree und Soße",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
           {
-            "dish": "Rindergulasch mit Kartoffelpüree",
+            "dish": "Bulgur-Hähnchen-Risotto",
             "description": "inkl. Tagessuppe",
             "price": "8,90 €"
           }
         ],
         "Mittwoch": [
           {
-            "dish": "Blumenkohl mit Sauce Hollandaise",
+            "dish": "Auberginen-Nudelauflauf",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
           {
-            "dish": "ChickenWings mit Tomatengemüsesoße mit Reis",
+            "dish": "Kartoffel-Hackauflauf",
             "description": "inkl. Tagessuppe",
             "price": "8,90 €"
           }
         ],
         "Donnerstag": [
           {
-            "dish": "Spinatnudeln",
+            "dish": "Kaisergemüse mit Kartoffeln und Kräutersoße",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
           {
-            "dish": "Dönerteller",
+            "dish": "Bami Goreng",
             "description": "inkl. Tagessuppe",
             "price": "8,90 €"
           }
         ],
         "Freitag": [
           {
-            "dish": "Käsespätzle mit Sommergemüse",
+            "dish": "Spinatstrudel mit Hirtenkäse",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
           {
-            "dish": "Goldbraun panierter Alaska-Seelachs mit Kartoffelsalat",
-            "description": null,
+            "dish": "Hähnchen-Geschnetzeltes mit Reis",
+            "description": "inkl. Tagessuppe",
             "price": "8,90 €"
           }
         ]
