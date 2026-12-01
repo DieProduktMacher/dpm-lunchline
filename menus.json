@@ -7,11 +7,19 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/30.11.2026_Tageskarte.pdf",
+      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/01.12.2026_Tageskarte.pdf",
       "format": "pdf",
-      "days": {},
-      "status": "stale",
-      "error": "Zuletzt gefundene Tageskarte ist vom 30.11.2026 (heute: 01.12.26) - Augustiner hat die Karte für heute vermutlich noch nicht hochgeladen."
+      "days": {
+        "Dienstag": [
+          {
+            "dish": "½ Hendl mit Pommes Frites",
+            "description": "Tagesangebot Mo–Fr, 11:30–15:00 Uhr",
+            "price": "9,90 €"
+          }
+        ]
+      },
+      "status": "ok",
+      "error": null
     },
     {
       "id": "moccasola",
@@ -268,7 +276,7 @@
       "address": "Schertlinstraße 4, 81379 München",
       "category": "bike",
       "travel_minutes": 5,
-      "source_url": "https://cdn.website.dish.co/media/e0/22/10321542/Muenchen-Speisekarte.pdf",
+      "source_url": "https://cdn.website.dish.co/media/3f/0d/10322992/Muenchen-Speisekarte.pdf",
       "format": "pdf",
       "days": {
         "Montag": [
@@ -285,7 +293,7 @@
         ],
         "Dienstag": [
           {
-            "dish": "Gemüsefrikadellen mit Kartoffelpüree und Soße",
+            "dish": "Gemüsefrikadellen mit Reis und Dip",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
