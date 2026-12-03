@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "restaurants": [
     {
       "id": "augustiner",
@@ -7,12 +7,12 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/02.12.2026_Tageskarte.pdf",
+      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/03.12.2026_Tageskarte.pdf",
       "format": "pdf",
       "days": {
-        "Mittwoch": [
+        "Donnerstag": [
           {
-            "dish": "Ofenfrischer Leberkäse mit Kartoffel-Gurkensalat und Augustiner-Dunkelbiersauce",
+            "dish": "Cordon Bleu vom Schwein mit Pommes Frites",
             "description": "Tagesangebot Mo–Fr, 11:30–15:00 Uhr",
             "price": "9,90 €"
           }
@@ -254,7 +254,7 @@
       "source_url": "https://www.alter-wirt-thalkirchen.de/#wochenkarte",
       "format": "html",
       "days": {
-        "Mittwoch": [
+        "Donnerstag": [
           {
             "dish": "Rahmwirsing mit zwei Spiegeleiern",
             "description": "und Butterkartoffeln",
@@ -276,7 +276,7 @@
       "address": "Schertlinstraße 4, 81379 München",
       "category": "bike",
       "travel_minutes": 5,
-      "source_url": "https://cdn.website.dish.co/media/3f/0d/10322992/Muenchen-Speisekarte.pdf",
+      "source_url": "https://cdn.website.dish.co/media/f0/40/10326625/Speisekarte.pdf",
       "format": "pdf",
       "days": {
         "Montag": [
@@ -317,12 +317,12 @@
         ],
         "Donnerstag": [
           {
-            "dish": "Kaisergemüse mit Kartoffeln und Kräutersoße",
+            "dish": "Kaisergemüse mit Kartoffelpüree",
             "description": "inkl. Tagessuppe",
             "price": "7,40 €"
           },
           {
-            "dish": "Bami Goreng",
+            "dish": "Hühnerfrikassee mit Kartoffelpüree",
             "description": "inkl. Tagessuppe",
             "price": "8,90 €"
           }
