@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "restaurants": [
     {
       "id": "augustiner",
@@ -7,11 +7,11 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/10.12.2026_Tageskarte.pdf",
+      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/11.12.2026_Tageskarte.pdf",
       "format": "pdf",
       "days": {},
-      "status": "stale",
-      "error": "Zuletzt gefundene Tageskarte ist vom 10.12.2026 (heute: 11.12.26) - Augustiner hat die Karte für heute vermutlich noch nicht hochgeladen."
+      "status": "error",
+      "error": "PDF gefunden, aber kein 'Tagesschmankerl' erkannt - Layout ggf. geändert."
     },
     {
       "id": "moccasola",
@@ -19,82 +19,11 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://cdn.shopify.com/s/files/1/0430/1049/0522/files/KW50_2026.pdf?v=1796626245",
+      "source_url": "https://www.moccasola.de/pages/moccasola-cafe",
       "format": "pdf",
-      "days": {
-        "Montag": [
-          {
-            "dish": "MOCCASOLA Dunkelbiergulasch vom Rind | Muschelnudeln",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Falafelwrap | Minzjoghurt | Gurke | Eisbergsalat",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Dienstag": [
-          {
-            "dish": "Speckpfannkuchen | Kräuterquark | Blattsalat",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Hausgemachte Gemüselasagne",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Mittwoch": [
-          {
-            "dish": "Burger/Schnitzeltag",
-            "description": null,
-            "price": null
-          },
-          {
-            "dish": "MOCCASOLA Bacon-oder Vegiburger | Rösti",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Als Double Burger  | +Käse",
-            "description": null,
-            "price": "16,90 €"
-          },
-          {
-            "dish": "Rahmschwammerl | Breznknödel",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Donnerstag": [
-          {
-            "dish": "Geflügelköttbullar | Kartoffelpüree | Preiselbeeren",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Südtiroler Schlutzer | braune Butter | Babyspinat",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Freitag": [
-          {
-            "dish": "Zander vom Grill | Salzkartoffeln | Gurkensalat",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Tagliatelle Gorgonzola",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ]
-      },
-      "status": "ok",
-      "error": null
+      "days": {},
+      "status": "error",
+      "error": "403 Client Error: Forbidden for url: https://www.moccasola.de/pages/moccasola-cafe"
     },
     {
       "id": "egghaus",
@@ -104,9 +33,70 @@
       "travel_minutes": 3,
       "source_url": "https://egghauscafe.de/lunch-menu/",
       "format": "html",
-      "days": {},
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='egghauscafe.de', port=443): Max retries exceeded with url: /lunch-menu/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='egghauscafe.de', port=443) at 0x7cd1ec3c84d0>, 'Connection to egghauscafe.de timed out. (connect timeout=15)'))"
+      "days": {
+        "Montag": [
+          {
+            "dish": "Penne  mit Gemüse und Tomatensauce",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit Peparoni und Sardellen",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Dienstag": [
+          {
+            "dish": "Penne  mit Gemüse und Tomatensauce",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit Peparoni und Sardellen",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Mittwoch": [
+          {
+            "dish": "Penne  mit Gemüse und Tomatensauce",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit Peparoni und Sardellen",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Donnerstag": [
+          {
+            "dish": "Penne  mit Gemüse und Tomatensauce",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit Peparoni und Sardellen",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Freitag": [
+          {
+            "dish": "Penne  mit Gemüse und Tomatensauce",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit Peparoni und Sardellen",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ]
+      },
+      "status": "ok",
+      "error": null
     },
     {
       "id": "lotus_asia",
@@ -189,22 +179,9 @@
       "travel_minutes": 8,
       "source_url": "https://www.alter-wirt-thalkirchen.de/#wochenkarte",
       "format": "html",
-      "days": {
-        "Freitag": [
-          {
-            "dish": "Gemüse-Strudel mit Kräuter-Weisweinsoße",
-            "description": "und Schnittlauch",
-            "price": "11,90 €"
-          },
-          {
-            "dish": "Hähnchenkeule mit Blaukraut",
-            "description": "Und Kartoffelknödel",
-            "price": "12,90 €"
-          }
-        ]
-      },
-      "status": "ok",
-      "error": null
+      "days": {},
+      "status": "error",
+      "error": "Mittagsmenü-Abschnitt ('Menu 1: ...') nicht gefunden - Seitenstruktur ggf. anders als erwartet."
     },
     {
       "id": "nilis_kitchen",
