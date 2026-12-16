@@ -7,11 +7,19 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/15.12.2026_Tageskarte.pdf",
+      "source_url": "https://augustiner-schuetzengarten.de/wp-content/uploads/16.12.2026_Tageskarte.pdf",
       "format": "pdf",
-      "days": {},
-      "status": "stale",
-      "error": "Zuletzt gefundene Tageskarte ist vom 15.12.2026 (heute: 16.12.26) - Augustiner hat die Karte für heute vermutlich noch nicht hochgeladen."
+      "days": {
+        "Mittwoch": [
+          {
+            "dish": "Fleischpflanzerl mit Kartoffel-Gurkensalat und Dunkelbiersauce",
+            "description": "Tagesangebot Mo–Fr, 11:30–15:00 Uhr",
+            "price": "9,90 €"
+          }
+        ]
+      },
+      "status": "ok",
+      "error": null
     },
     {
       "id": "moccasola",
@@ -19,77 +27,11 @@
       "address": "Zielstattstraße, 81379 München",
       "category": "walk",
       "travel_minutes": 10,
-      "source_url": "https://cdn.shopify.com/s/files/1/0430/1049/0522/files/KW51_2026.pdf?v=1797233782",
+      "source_url": "https://cdn.shopify.com/s/files/1/0430/1049/0522/files/Weihnachtsferien_1.png?v=1796811114",
       "format": "pdf",
-      "days": {
-        "Montag": [
-          {
-            "dish": "Medaillons vom Schweinefilet | Speckbohnen | Spätzle",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Tortellini | Tomaten-Sahne Sauce | Grana Padano",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Dienstag": [
-          {
-            "dish": "Fleischpflanzerl | Kohlrabi-Kartoffelragout",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Rahmspinat | 2 Spiegeleier | Salzkartoffeln",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Mittwoch": [
-          {
-            "dish": "Burger/Schnitzeltag",
-            "description": null,
-            "price": null
-          },
-          {
-            "dish": "Jägerschnitzel | Kroketten",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Blumenkohl-Kartoffel Auflauf | Bergkäse",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Donnerstag": [
-          {
-            "dish": "Thaicurry | Hühnchen | Gemüse | Duftreis  a,m,n,",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Käsespätzle | Röstzwiebel",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ],
-        "Freitag": [
-          {
-            "dish": "Pasta Frutti di Mare | Rucola | Grana Padano",
-            "description": null,
-            "price": "12,90 €"
-          },
-          {
-            "dish": "Udon Nudeln | Pak Choy Gemüse",
-            "description": null,
-            "price": "11,50 €"
-          }
-        ]
-      },
-      "status": "ok",
-      "error": null
+      "days": {},
+      "status": "error",
+      "error": "Verlinkte Datei ist kein PDF (evtl. Ankündigung statt Speisekarte)."
     },
     {
       "id": "egghaus",
@@ -99,9 +41,70 @@
       "travel_minutes": 3,
       "source_url": "https://egghauscafe.de/lunch-menu/",
       "format": "html",
-      "days": {},
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='egghauscafe.de', port=443): Max retries exceeded with url: /lunch-menu/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='egghauscafe.de', port=443) at 0x7ece7f5bfb90>, 'Connection to egghauscafe.de timed out. (connect timeout=15)'))"
+      "days": {
+        "Montag": [
+          {
+            "dish": "Spaghettini mit aglio e olio mit Peperoncini",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit scharfem Salami und Rucola",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Dienstag": [
+          {
+            "dish": "Spaghettini mit aglio e olio mit Peperoncini",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit scharfem Salami und Rucola",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Mittwoch": [
+          {
+            "dish": "Spaghettini mit aglio e olio mit Peperoncini",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit scharfem Salami und Rucola",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Donnerstag": [
+          {
+            "dish": "Spaghettini mit aglio e olio mit Peperoncini",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit scharfem Salami und Rucola",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ],
+        "Freitag": [
+          {
+            "dish": "Spaghettini mit aglio e olio mit Peperoncini",
+            "description": null,
+            "price": "10,50 €"
+          },
+          {
+            "dish": "Pinsa mit scharfem Salami und Rucola",
+            "description": null,
+            "price": "11,50 €"
+          }
+        ]
+      },
+      "status": "ok",
+      "error": null
     },
     {
       "id": "lotus_asia",
