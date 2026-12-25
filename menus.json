@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "restaurants": [
     {
       "id": "augustiner",
@@ -155,7 +155,7 @@
       "source_url": "https://www.alter-wirt-thalkirchen.de/#wochenkarte",
       "format": "html",
       "days": {
-        "Donnerstag": [
+        "Freitag": [
           {
             "dish": "Cremige Parmesan-Pasta",
             "description": "mit Grünen Erbsen",
